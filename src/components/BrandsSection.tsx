@@ -28,12 +28,12 @@ const BrandsSection = () => {
   ];
 
   return (
-    <section className="japandi-section bg-background">
+    <section className="japandi-section bg-gradient-to-r from-sunset/5 via-background to-ocean/5">
       <div className="japandi-container">
         <div className="text-center space-y-16">
           <div className="space-y-4">
             <h2 className="text-3xl md:text-5xl font-crimson text-balance">
-              Trusted by <span className="font-semibold">exceptional brands</span>
+              Trusted by <span className="font-semibold bg-gradient-to-r from-sunset via-accent to-lavender bg-clip-text text-transparent">exceptional brands</span>
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Carefully curated partnerships with international leaders in beauty and haircare
@@ -46,7 +46,7 @@ const BrandsSection = () => {
                 key={brand.name}
                 className="group cursor-pointer"
               >
-                <div className="japandi-card p-8 text-center space-y-6 h-full">
+                <div className="japandi-card p-8 text-center space-y-6 h-full hover:bg-gradient-to-br hover:from-ocean/5 hover:to-accent/5 transition-all duration-500">
                   <div className="h-24 flex items-center justify-center">
                     <img 
                       src={brand.image} 

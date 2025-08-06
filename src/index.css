@@ -8,38 +8,48 @@
 
 @layer base {
   :root {
-    /* Japandi Color Palette - Natural, warm, minimal */
-    --background: 32 25% 98%;
-    --foreground: 30 15% 12%;
+    /* Japandi Colorful Palette - Natural meets vibrant */
+    --background: 28 30% 98%;
+    --foreground: 220 15% 12%;
 
-    --card: 32 25% 99%;
-    --card-foreground: 30 15% 12%;
+    --card: 28 25% 97%;
+    --card-foreground: 220 15% 12%;
 
-    --popover: 32 25% 99%;
-    --popover-foreground: 30 15% 12%;
+    --popover: 28 25% 97%;
+    --popover-foreground: 220 15% 12%;
 
-    /* Primary - Charcoal with warm undertones */
-    --primary: 30 20% 15%;
-    --primary-foreground: 32 25% 98%;
+    /* Primary - Deep forest green */
+    --primary: 158 45% 25%;
+    --primary-foreground: 28 30% 98%;
 
-    /* Secondary - Warm stone */
-    --secondary: 32 12% 92%;
-    --secondary-foreground: 30 20% 15%;
+    /* Secondary - Warm terracotta */
+    --secondary: 18 65% 85%;
+    --secondary-foreground: 220 15% 12%;
 
-    /* Muted tones - Soft beige */
-    --muted: 32 15% 95%;
-    --muted-foreground: 30 8% 45%;
+    /* Muted tones - Soft sage */
+    --muted: 140 15% 92%;
+    --muted-foreground: 220 8% 45%;
 
-    /* Accent - Natural wood tone */
-    --accent: 35 20% 88%;
-    --accent-foreground: 30 20% 15%;
+    /* Accent - Vibrant coral */
+    --accent: 12 75% 65%;
+    --accent-foreground: 28 30% 98%;
+
+    /* Additional colorful tokens */
+    --ocean: 195 75% 55%;
+    --ocean-foreground: 28 30% 98%;
+    
+    --sunset: 25 85% 65%;
+    --sunset-foreground: 220 15% 12%;
+    
+    --lavender: 260 30% 75%;
+    --lavender-foreground: 220 15% 12%;
 
     --destructive: 0 65% 55%;
-    --destructive-foreground: 32 25% 98%;
+    --destructive-foreground: 28 30% 98%;
 
-    --border: 32 12% 85%;
-    --input: 32 12% 90%;
-    --ring: 30 20% 15%;
+    --border: 140 15% 80%;
+    --input: 140 15% 88%;
+    --ring: 158 45% 25%;
 
     --radius: 0.125rem;
 
@@ -127,11 +137,11 @@
     text-wrap: balance;
   }
 
-  /* Japandi aesthetic enhancements */
+  /* Japandi colorful aesthetic enhancements */
   .japandi-card {
     @apply bg-card/60 backdrop-blur-sm border-border/30 rounded-sm shadow-sm;
     @apply transition-all duration-700 ease-out;
-    @apply hover:bg-card/80 hover:shadow-md hover:border-border/50;
+    @apply hover:bg-card/80 hover:shadow-lg hover:border-accent/30;
   }
 
   .japandi-grid {
@@ -141,5 +151,30 @@
   .brand-logo {
     @apply grayscale hover:grayscale-0 transition-all duration-500;
     @apply opacity-70 hover:opacity-100;
+  }
+
+  .colorful-gradient {
+    background: linear-gradient(135deg, 
+      hsl(var(--primary)) 0%, 
+      hsl(var(--ocean)) 25%, 
+      hsl(var(--accent)) 50%, 
+      hsl(var(--sunset)) 75%, 
+      hsl(var(--lavender)) 100%);
+  }
+
+  .accent-border {
+    @apply border-l-4 border-accent;
+  }
+
+  .ocean-accent {
+    @apply bg-ocean/10 border-ocean/20;
+  }
+
+  .sunset-accent {
+    @apply bg-sunset/10 border-sunset/20;
+  }
+
+  .lavender-accent {
+    @apply bg-lavender/10 border-lavender/20;
   }
 }

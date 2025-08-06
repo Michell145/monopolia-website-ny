@@ -12,14 +12,14 @@ const Navigation = () => {
   ];
 
   return (
-    <nav className="sticky top-0 bg-background/90 backdrop-blur-md border-b border-border/30 z-50">
+    <nav className="sticky top-0 bg-background/90 backdrop-blur-md border-b border-gradient-to-r from-ocean/20 via-accent/20 to-sunset/20 z-50">
       <div className="japandi-container">
         <div className="flex items-center justify-between h-20">
           <Link to="/" className="flex items-center space-x-3">
-            <div className="text-2xl font-crimson font-semibold tracking-wide text-foreground">
+            <div className="text-2xl font-crimson font-semibold tracking-wide bg-gradient-to-r from-primary to-ocean bg-clip-text text-transparent">
               MONOPOLIA
             </div>
-            <div className="text-xs font-inter text-muted-foreground tracking-wider uppercase">
+            <div className="text-xs font-inter text-accent tracking-wider uppercase">
               Quality Brands
             </div>
           </Link>
@@ -31,7 +31,7 @@ const Navigation = () => {
                 to={item.path}
                 className={cn(
                   "text-sm font-inter font-medium transition-all duration-300 hover:text-foreground relative",
-                  "after:absolute after:bottom-[-8px] after:left-0 after:h-[1px] after:bg-primary after:transition-all after:duration-300",
+                  "after:absolute after:bottom-[-8px] after:left-0 after:h-[1px] after:bg-gradient-to-r after:from-ocean after:to-accent after:transition-all after:duration-300",
                   location.pathname === item.path
                     ? "text-foreground after:w-full"
                     : "text-muted-foreground after:w-0 hover:after:w-full"
