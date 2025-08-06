@@ -1,22 +1,22 @@
 const WhatWeDoSection = () => {
   return (
-    <section className="japandi-section bg-muted/30">
+    <section className="japandi-section bg-muted/20">
       <div className="japandi-container">
-        <div className="grid md:grid-cols-2 gap-16 items-center">
-          <div className="space-y-6">
-            <h2 className="text-3xl md:text-4xl font-light">
+        <div className="grid md:grid-cols-2 gap-16 lg:gap-24 items-center">
+          <div className="space-y-8">
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-crimson text-balance leading-tight">
               We take your brand to its{" "}
-              <span className="font-medium">right destination</span>
+              <span className="font-semibold text-primary">right destination</span>
             </h2>
           </div>
           
-          <div className="space-y-6">
-            <p className="text-lg text-muted-foreground leading-relaxed">
+          <div className="space-y-8">
+            <p className="text-xl text-muted-foreground leading-relaxed font-light">
               Selected Brands acts as an extension of your brand, where we take 
               full responsibility for the entire brand journey.
             </p>
             
-            <p className="text-lg text-muted-foreground leading-relaxed">
+            <p className="text-xl text-muted-foreground leading-relaxed font-light">
               Our expertise and knowledge about the different markets, combined 
               with a strong and passionate team across all functions, allow us 
               to present our brands in the best possible way in each marketplace.

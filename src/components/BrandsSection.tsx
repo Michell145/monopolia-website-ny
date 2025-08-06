@@ -1,32 +1,64 @@
 const BrandsSection = () => {
   const brands = [
-    { name: "Petal Fresh", description: "Natural beauty products" },
-    { name: "Lola from Rio", description: "Brazilian haircare" },
-    { name: "Arganmidas", description: "Argan-based treatments" },
-    { name: "Wella", description: "Professional haircare" },
-    { name: "Schwarzkopf", description: "Premium hair products" },
+    { 
+      name: "Petal Fresh", 
+      description: "Live pure, free & simple",
+      image: "/lovable-uploads/eb92cdb8-26d0-47de-a114-bd16e374a3f8.png"
+    },
+    { 
+      name: "Lola from Rio", 
+      description: "Brazilian haircare innovation",
+      image: "/lovable-uploads/0a6cc673-4bdc-49ba-8194-31297ce46cec.png"
+    },
+    { 
+      name: "Arganmidas", 
+      description: "Argan Natural Captivating Series",
+      image: "/lovable-uploads/d67b7b69-3899-45c5-ab3a-c2d9ac1aef52.png"
+    },
+    { 
+      name: "Wella Professionals", 
+      description: "Professional haircare excellence",
+      image: "/lovable-uploads/7e21f34c-cba9-40b8-bc7b-de4170fe0523.png"
+    },
+    { 
+      name: "Schwarzkopf Professional", 
+      description: "Premium hair solutions",
+      image: "/lovable-uploads/f4fac55b-5500-4d76-8e3b-f7af91cbe593.png"
+    },
   ];
 
   return (
     <section className="japandi-section bg-background">
       <div className="japandi-container">
-        <div className="text-center space-y-12">
-          <h2 className="text-3xl md:text-4xl font-light">
-            Trusted by <span className="font-medium">Top Brands</span>
-          </h2>
+        <div className="text-center space-y-16">
+          <div className="space-y-4">
+            <h2 className="text-3xl md:text-5xl font-crimson text-balance">
+              Trusted by <span className="font-semibold">exceptional brands</span>
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Carefully curated partnerships with international leaders in beauty and haircare
+            </p>
+          </div>
           
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
+          <div className="japandi-grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
             {brands.map((brand) => (
               <div
                 key={brand.name}
-                className="group cursor-pointer transition-all duration-300"
+                className="group cursor-pointer"
               >
-                <div className="bg-card border border-border rounded-lg p-6 h-32 flex items-center justify-center transition-all duration-300 group-hover:shadow-lg group-hover:border-primary/20 group-hover:scale-105">
-                  <div className="text-center">
-                    <p className="font-medium text-foreground text-sm">
+                <div className="japandi-card p-8 text-center space-y-6 h-full">
+                  <div className="h-24 flex items-center justify-center">
+                    <img 
+                      src={brand.image} 
+                      alt={`${brand.name} logo`}
+                      className="brand-logo max-h-full max-w-full object-contain"
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <h3 className="font-inter font-medium text-foreground">
                       {brand.name}
-                    </p>
-                    <p className="text-xs text-muted-foreground mt-1">
+                    </h3>
+                    <p className="text-sm text-muted-foreground">
                       {brand.description}
                     </p>
                   </div>
