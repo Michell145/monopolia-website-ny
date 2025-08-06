@@ -149,8 +149,8 @@
   }
 
   .brand-logo {
-    @apply grayscale hover:grayscale-0 transition-all duration-500;
-    @apply opacity-70 hover:opacity-100;
+    @apply transition-all duration-500;
+    @apply opacity-90 hover:opacity-100;
   }
 
   .colorful-gradient {
