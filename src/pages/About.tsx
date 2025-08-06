@@ -90,10 +90,12 @@ const About = () => {
               </div>
             </div>
             
-            <div className="bg-muted/50 rounded-lg p-8">
-              <div className="h-64 bg-gradient-to-br from-primary/10 to-accent/20 rounded-lg flex items-center justify-center">
-                <span className="text-muted-foreground text-sm">Performance Visual</span>
-              </div>
+            <div className="bg-gradient-to-br from-ocean/5 via-background to-accent/5 rounded-lg p-2 shadow-lg">
+              <img 
+                src="/lovable-uploads/26468abc-16b4-4e19-9b1b-1aa8f4e09894.png" 
+                alt="Our modern distribution warehouse facility"
+                className="w-full h-64 object-cover rounded-lg"
+              />
             </div>
           </div>
         </div>
