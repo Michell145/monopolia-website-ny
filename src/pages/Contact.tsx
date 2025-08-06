@@ -82,7 +82,7 @@ const Contact = () => {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-light text-center mb-12">Enquiries</h2>
             
-            <div className="grid md:grid-cols-5 gap-8">
+            <div className="grid md:grid-cols-2 gap-8 max-w-2xl mx-auto">
               <div className="bg-card border border-border rounded-lg p-8 text-center space-y-4 transition-all duration-300 hover:shadow-lg hover:border-primary/20">
                 <h3 className="text-xl font-medium">General</h3>
                 <a 
@@ -94,65 +94,12 @@ const Contact = () => {
               </div>
 
               <div className="bg-card border border-border rounded-lg p-8 text-center space-y-4 transition-all duration-300 hover:shadow-lg hover:border-primary/20">
-                <h3 className="text-xl font-medium">Prospect</h3>
-                <a 
-                  href="mailto:prospects@monopolia.se" 
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                >
-                  prospects@monopolia.se
-                </a>
-              </div>
-
-              <div className="bg-card border border-border rounded-lg p-8 text-center space-y-4 transition-all duration-300 hover:shadow-lg hover:border-primary/20">
                 <h3 className="text-xl font-medium">Sales</h3>
                 <a 
                   href="mailto:sales@monopolia.se" 
                   className="text-muted-foreground hover:text-foreground transition-colors"
                 >
                   sales@monopolia.se
-                </a>
-              </div>
-
-              <div className="bg-card border border-border rounded-lg p-8 text-center space-y-4 transition-all duration-300 hover:shadow-lg hover:border-primary/20">
-                <h3 className="text-xl font-medium">E-commerce</h3>
-                <a 
-                  href="mailto:e-com@monopolia.se" 
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                >
-                  e-com@monopolia.se
-                </a>
-              </div>
-
-              <div className="bg-card border border-border rounded-lg p-8 text-center space-y-4 transition-all duration-300 hover:shadow-lg hover:border-primary/20">
-                <h3 className="text-xl font-medium">Customer Service</h3>
-                <a 
-                  href="mailto:mailbox@monopolia.se" 
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                >
-                  mailbox@monopolia.se
-                </a>
-              </div>
-            </div>
-
-            {/* Additional Contact Categories */}
-            <div className="grid md:grid-cols-2 gap-8 mt-8 max-w-2xl mx-auto">
-              <div className="bg-card border border-border rounded-lg p-8 text-center space-y-4 transition-all duration-300 hover:shadow-lg hover:border-primary/20">
-                <h3 className="text-xl font-medium">Marketing</h3>
-                <a 
-                  href="mailto:marketing@monopolia.se" 
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                >
-                  marketing@monopolia.se
-                </a>
-              </div>
-
-              <div className="bg-card border border-border rounded-lg p-8 text-center space-y-4 transition-all duration-300 hover:shadow-lg hover:border-primary/20">
-                <h3 className="text-xl font-medium">Finance</h3>
-                <a 
-                  href="mailto:finance@monopolia.se" 
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                >
-                  finance@monopolia.se
                 </a>
               </div>
             </div>
