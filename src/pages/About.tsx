@@ -1,16 +1,4 @@
 const About = () => {
-  const stats = [
-    { value: "$50,000", label: "In Revenue" },
-    { value: "22", label: "Offices" },
-    { value: "5", label: "Countries" },
-    { value: "32.5m", label: "Population" },
-    { value: "59,000 sqm", label: "Warehouse" },
-    { value: "8", label: "Conference" },
-    { value: "2", label: "Warehouses" },
-    { value: "€17m", label: "Logistics" },
-    { value: "8", label: "New Stores" },
-  ];
-
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
@@ -101,53 +89,6 @@ const About = () => {
         </div>
       </section>
 
-      {/* Key Figures */}
-      <section className="japandi-section bg-muted/30">
-        <div className="japandi-container">
-          <div className="text-center space-y-12">
-            <h2 className="text-3xl md:text-4xl font-light">Key Figures</h2>
-            
-            <div className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
-              {stats.map((stat, index) => (
-                <div key={index} className="text-center space-y-2">
-                  <div className="text-2xl md:text-3xl font-light text-foreground">
-                    {stat.value}
-                  </div>
-                  <div className="text-sm text-muted-foreground">
-                    {stat.label}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Team Section */}
-      <section className="japandi-section bg-background">
-        <div className="japandi-container">
-          <div className="grid md:grid-cols-2 gap-16 max-w-4xl mx-auto">
-            <div className="text-center space-y-4">
-              <div className="w-32 h-32 bg-muted rounded-full mx-auto"></div>
-              <h3 className="text-xl font-medium">Anders Börve</h3>
-              <p className="text-sm text-muted-foreground">
-                anders.borve@selectedbrands.com
-              </p>
-            </div>
-            
-            <div className="text-center space-y-4">
-              <div className="w-32 h-32 bg-muted rounded-full mx-auto"></div>
-              <h3 className="text-xl font-medium">Henrik Hobik</h3>
-              <p className="text-sm text-muted-foreground">
-                Executive Chairman
-              </p>
-              <p className="text-sm text-muted-foreground">
-                henrik.hobik@selectedbrands.com
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };
